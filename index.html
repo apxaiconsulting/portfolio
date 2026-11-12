@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joaquin Pimentel — AI Systems Specialist</title>
+<meta name="description" content="Joaquin Pimentel is an AI Systems Specialist who builds AI-assisted research workflows, internal business tools, CRMs and operations dashboards for real businesses.">
+<meta name="theme-color" content="#0c0d0f">
+<link rel="canonical" href="https://apxaiconsulting.github.io/portfolio/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Joaquin Pimentel — AI Systems Specialist">
+<meta property="og:description" content="AI-assisted research workflows, internal business tools, CRMs and operations dashboards for real businesses.">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">
+        <strong>Joaquin Pimentel</strong>
+        <span>AI Systems Specialist</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-sm btn-accent nav-cta" href="#contact">Get in touch</a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navDrawer" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-drawer" id="navDrawer" hidden>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- ───────────── Hero ───────────── -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroName"></h1>
+        <p class="hero-tagline" id="heroTagline"></p>
+        <p class="hero-intro" id="heroIntro"></p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#projects">View projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact me</a>
+          <a class="btn btn-quiet" id="heroResume" href="resume.pdf" target="_blank" rel="noopener" hidden>Résumé (PDF)</a>
+        </div>
+        <ul class="hero-meta" id="heroMeta"></ul>
+      </div>
+
+      <aside class="hero-card" aria-label="At a glance">
+        <div class="hero-card-head">
+          <span class="mono">currently</span>
+        </div>
+        <dl class="glance" id="heroGlance"></dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ───────────── About ───────────── -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="mono section-tag">01 — About</p>
+        <h2>Business problems first, AI second</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal" id="aboutCopy"></div>
+        <div class="approach" id="approach"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── Projects ───────────── -->
+  <section class="section section-alt" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="mono section-tag">02 — Projects</p>
+        <h2>Systems I've built</h2>
+        <p class="section-lede">Each one started as an operational problem someone was solving by hand. The ones marked live are open to try. Internal systems are described without company names, screenshots or client data.</p>
+      </div>
+
+      <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="projects" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ───────────── Skills ───────────── -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="mono section-tag">03 — Skills &amp; tools</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills" id="skills-grid"></div>
+      <p class="skills-note reveal" id="skillsNote"></p>
+    </div>
+  </section>
+
+  <!-- ───────────── Experience ───────────── -->
+  <section class="section section-alt" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="mono section-tag">04 — Experience</p>
+        <h2>Where I've done it</h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+      <div class="prior reveal" id="prior"></div>
+    </div>
+  </section>
+
+  <!-- ───────────── Contact ───────────── -->
+  <section class="section section-contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box reveal">
+        <p class="mono section-tag">05 — Contact</p>
+        <h2 id="contactHeading"></h2>
+        <p class="contact-body" id="contactBody"></p>
+        <div class="contact-links" id="contactLinks"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span id="footerName"></span>
+    <span class="mono" id="footerYear"></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
