@@ -36,6 +36,9 @@
 
 *,*::before,*::after{ box-sizing:border-box }
 
+/* the hidden attribute must win over the display rules below */
+[hidden]{ display:none !important }
+
 html{ scroll-behavior:smooth; scroll-padding-top:86px; -webkit-text-size-adjust:100% }
 
 body{

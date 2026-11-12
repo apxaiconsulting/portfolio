@@ -31,6 +31,8 @@
   if (p.resume) {
     resumeBtn.href = p.resume;
     resumeBtn.hidden = false;
+  } else {
+    resumeBtn.remove(); // no résumé set: drop the button and its dead href
   }
 
   const metaUl = $("#heroMeta");
