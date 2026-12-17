@@ -214,7 +214,7 @@ const CONTENT = {
       title: "Fiveday",
       org: "Independent build",
       group: "Independent builds",
-      status: "Live",
+      status: "Shipped",
       summary:
         "Paste an email or task list, get a planned week and an end-of-day report.",
       problem:
@@ -222,7 +222,7 @@ const CONTENT = {
       solution:
         "Paste anything in and it pulls out the action items — stripping greetings, signatures and quoted replies, scoring each remaining line on whether it's really a task, and guessing the responsibility area, due date and priority from the wording. Low-confidence lines are kept visible rather than silently dropped. The work lays out across five days, and at the end of the day it writes a report that separates what's finished from what's in progress.",
       tools: ["Claude Code", "Cloudflare Workers", "PWA"],
-      link: "https://apxaiconsulting.github.io/fiveday/",
+      link: "",
     },
     {
       title: "EOD Generator",
@@ -242,7 +242,7 @@ const CONTENT = {
       title: "Leave Ledger",
       org: "Independent build",
       group: "Independent builds",
-      status: "Live",
+      status: "Shipped",
       summary:
         "PTO and paid-holiday tracker that applies an accrual policy automatically.",
       problem:
@@ -250,7 +250,7 @@ const CONTENT = {
       solution:
         "A tracker that works the accrual tier out from the employment start date, resets each January while keeping the closed years, applies the weekend rules to the holiday calendar, and banks a worked holiday as an extra usable day. Everything stays in the browser, with a backup and restore box for moving between devices.",
       tools: ["Claude Code", "PWA"],
-      link: "https://apxaiconsulting.github.io/leave-ledger/",
+      link: "",
     },
     {
       title: "Land Listing Assistant",
