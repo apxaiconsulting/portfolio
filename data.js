@@ -97,6 +97,20 @@ const CONTENT = {
       link: "",
     },
     {
+      title: "Redline",
+      org: "Independent build",
+      group: "Independent builds",
+      status: "Live",
+      summary:
+        "An AI testing workbench for finding and fixing chatbot failures.",
+      problem:
+        "A chatbot can handle a routine sales question and still invent a discount or reveal information when a customer pushes back. Teams need a way to repeat those tests after changing a prompt.",
+      solution:
+        "I built a workbench that runs and scores tests for data leaks, hallucinations and responses that break business rules. Try the sample car sales bot, review the failures, then revise its instructions and run the tests again.",
+      tools: ["JavaScript", "AI red teaming", "Prompt evaluation"],
+      link: "https://apxaiconsulting.github.io/redline/",
+    },
+    {
       title: "Tax Deed Reader",
       org: "US real estate investment company",
       group: "Business systems",
@@ -109,6 +123,20 @@ const CONTENT = {
         "An AI-assisted reader that parses county records and pulls out what the research team needs, built county by county, with safeguards that flag a mismatch instead of guessing. I developed and tested the county-specific behaviour and improved parsing accuracy as new counties came online.",
       tools: ["Claude", "Claude Code", "Document parsing"],
       link: "",
+    },
+    {
+      title: "Investment Intelligence",
+      org: "Independent build",
+      group: "Independent builds",
+      status: "Live",
+      summary:
+        "Turn a financial filing or property offering into a research note with page citations.",
+      problem:
+        "Checking a deal means tracking figures across pages, rebuilding ratios and testing assumptions. A summary alone makes it hard to trace a surprising number back to its source.",
+      solution:
+        "I built a tool that checks extracted quotes against the document and calculates ratios in the browser. In the sample property deal, you can change the exit cap rate and compare the projected return with the sponsor’s estimate.",
+      tools: ["JavaScript", "Document analysis", "Financial modeling"],
+      link: "https://apxaiconsulting.github.io/investment-intelligence/",
     },
     {
       title: "AI Operations Dashboard",
@@ -192,6 +220,20 @@ const CONTENT = {
         "Paste anything in and it pulls out the action items — stripping greetings, signatures and quoted replies, scoring each remaining line on whether it's really a task, and guessing the responsibility area, due date and priority from the wording. Low-confidence lines are kept visible rather than silently dropped. The work lays out across five days, and at the end of the day it writes a report that separates what's finished from what's in progress.",
       tools: ["Claude Code", "Cloudflare Workers", "PWA"],
       link: "https://apxaiconsulting.github.io/fiveday/",
+    },
+    {
+      title: "EOD Generator",
+      org: "Independent build",
+      group: "Independent builds",
+      status: "Live",
+      summary:
+        "Turn rough work notes into an end-of-day report tailored to a role.",
+      problem:
+        "At the end of a shift, the details are in my notes, but I still have to sort them into the categories my team uses for reporting.",
+      solution:
+        "I built a report generator that sends the notes and editable role instructions to Gemini through a Cloudflare Worker. The browser keeps the report history, so I can revisit earlier updates or export a backup.",
+      tools: ["Gemini", "Cloudflare Workers", "JavaScript"],
+      link: "https://apxaiconsulting.github.io/eod-generator/",
     },
     {
       title: "Leave Ledger",
