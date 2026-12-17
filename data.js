@@ -30,10 +30,10 @@ const CONTENT = {
     name: "Joaquin Pimentel",
     title: "AI Systems Specialist",
     tagline:
-      "I build AI-assisted systems for real businesses: research workflows, internal tools, CRMs, and operations dashboards.",
+      "I build AI tools that help operations teams research properties, check records and decide which leads to pursue.",
     intro:
-      "I start with the operational problem, design something practical, implement it, then test it against real work and keep improving it.",
-    meta: ["Remote · UTC+8", "Available for AI systems & AI operations roles"],
+      "I moved a property research CRM onto AWS and built a deed reader that flags mismatched records. You can also try my AI testing and financial research tools below.",
+    meta: ["Philippines · UTC+8", "Open to remote AI systems and automation roles"],
     email: "joaquinrpimentel@gmail.com",
     phone: "+63 910 537 6899",
     phoneHref: "+639105376899",
@@ -46,17 +46,16 @@ const CONTENT = {
 
     // the small "currently" card next to the hero
     glance: [
-      { label: "Role", value: "AI Systems Specialist, US real estate investment company" },
-      { label: "Also", value: "Operations & Asset Manager, hospitality business (PH)" },
-      { label: "Building", value: "Research workflows, internal CRMs, ops dashboards" },
-      { label: "Working with", value: "Claude · Claude Code · Claude API · SQLite" },
+      { label: "Role", value: "AI Systems Specialist · US real estate" },
+      { label: "In production", value: "Property research CRM on AWS EC2" },
+      { label: "Quality checks", value: "64 passing tests for the Tax Deed Reader" },
+      { label: "Core tools", value: "Claude API · JavaScript · SQLite · AWS" },
     ],
   },
 
   about: [
-    "I'm an AI Systems Specialist. Most of what I build is internal: the tools a team actually uses to get through its day. Research workflows, lead qualification, CRMs, reporting dashboards.",
-    "I currently work with a US-based real estate investment company, where I design AI-assisted property research workflows and build the internal applications the research and acquisitions side runs on, using Claude, Claude Code, custom GPTs, the Claude API, and SQLite.",
-    "Before that, and still today, I run operations for a hospitality business in the Philippines. That's where I learned to look at a business as a set of processes first and tools second, which is still how I approach every system I build.",
+    "Running a cabin business taught me how easily a missed update can turn into a booking problem. I brought that experience to real estate, where one incorrect record can send a research team after the wrong property.",
+    "I work with researchers and acquisitions staff to turn those decisions into software. I design the workflow, connect the data, deploy the tools and maintain them after launch.",
   ],
 
   approach: [
@@ -84,20 +83,22 @@ const CONTENT = {
   projects: [
     {
       title: "Messy Title CRM",
+      featured: true,
       org: "US real estate investment company",
       group: "Business systems",
-      status: "In development",
+      status: "Shipped",
       summary:
-        "Internal CRM for messy-title property research and lead qualification.",
+        "A property research CRM deployed on AWS for a US acquisitions team.",
       problem:
-        "Property research on titles with defects produces a lot of loose information: owners, potential heirs, parcels, notes, mailing status. Spreadsheets stop holding up once the records pile up and nobody can tell which lead is actually ready to work.",
+        "Owners, heirs and mailing history were scattered across spreadsheets. Researchers had to piece them together to see whether a property was ready for outreach.",
       solution:
-        "An internal CRM that keeps research records structured and moves a property through qualification, so the acquisitions and mailing processes work from one source instead of several disconnected files.",
-      tools: ["SQLite", "Claude Code", "Claude"],
+        "I organized each case around the property, linked call notes and ownership records, and added a check that blocks mail to known bad addresses. I moved the SQLite CRM to AWS EC2 and set up nightly backups.",
+      tools: ["AWS EC2", "SQLite", "Claude Code"],
       link: "",
     },
     {
       title: "Redline",
+      featured: true,
       org: "Independent build",
       group: "Independent builds",
       status: "Live",
@@ -112,20 +113,22 @@ const CONTENT = {
     },
     {
       title: "Tax Deed Reader",
+      featured: true,
       org: "US real estate investment company",
       group: "Business systems",
       status: "",
       summary:
-        "AI-assisted research system for reading county tax and deed records.",
+        "AI-assisted deed matching with 64 passing tests for county record processing.",
       problem:
-        "County tax and deed records arrive in a different format from every county, and attaching the wrong deed to a property is an expensive mistake to make downstream.",
+        "Two subdivisions can have the same lot and block numbers. Matching on those numbers alone can attach the wrong deed to a property.",
       solution:
-        "An AI-assisted reader that parses county records and pulls out what the research team needs, built county by county, with safeguards that flag a mismatch instead of guessing. I developed and tested the county-specific behaviour and improved parsing accuracy as new counties came online.",
-      tools: ["Claude", "Claude Code", "Document parsing"],
+        "I built county-specific parsing rules and added a subdivision check to flag conflicts for review. I test the reader against known records as I add counties.",
+      tools: ["Claude", "Document parsing", "Regression testing"],
       link: "",
     },
     {
       title: "Investment Intelligence",
+      featured: true,
       org: "Independent build",
       group: "Independent builds",
       status: "Live",
@@ -306,11 +309,11 @@ const CONTENT = {
   skills: [
     {
       group: "AI platforms",
-      items: ["Claude", "Claude Code", "Claude API", "ChatGPT", "Custom GPTs"],
+      items: ["Claude", "Claude Code", "Claude API", "Gemini", "ChatGPT", "Custom GPTs"],
     },
     {
       group: "Systems & data",
-      items: ["SQLite", "Supabase", "Airtable", "Podio", "Google Sheets", "AWS EC2"],
+      items: ["JavaScript", "Cloudflare Workers", "SQLite", "Supabase", "Airtable", "Podio", "Google Sheets", "AWS EC2"],
     },
     {
       group: "Core capabilities",
@@ -340,13 +343,10 @@ const CONTENT = {
       context: "US-based real estate investment company",
       featured: true,
       bullets: [
-        "Build and improve AI-assisted property research workflows used by the research team.",
-        "Develop and refine the Tax Deed Reader for county tax and deed research, including county-specific support and accuracy safeguards.",
-        "Develop the Messy Title CRM on SQLite to structure research records and lead qualification.",
-        "Build AI assistants for research, property listings, deal calculations, and lead qualification.",
-        "Develop an AI Operations Dashboard and KPI monitoring for operational visibility.",
-        "Improve internal workflows using Claude and Claude Code, and work across Podio, Airtable, APIs, Google Sheets, and AWS EC2.",
-        "Identify operational bottlenecks and implement practical AI solutions against them.",
+        "Build and maintain property research tools for researchers and acquisitions staff, from the first workflow review through deployment.",
+        "Migrated a SQLite CRM to AWS EC2 and added nightly backups, disk monitoring and safeguards against repeat mail to invalid addresses.",
+        "Developed a deed reader with county-specific checks to catch conflicting property records before outreach.",
+        "Connect Podio, Airtable, Google Sheets and custom APIs to automate reporting and track stalled work.",
       ],
     },
     {
@@ -388,7 +388,7 @@ const CONTENT = {
   ],
 
   contact: {
-    heading: "Let's talk",
-    body: "I'm open to AI Systems Specialist, AI operations, and AI automation roles, and to building practical AI systems for businesses that have a process problem worth solving.",
+    heading: "Hiring for AI systems or automation?",
+    body: "I’m based in the Philippines and open to remote roles in AI implementation, workflow automation and operations. Email me the role or the process your team wants to improve.",
   },
 };
