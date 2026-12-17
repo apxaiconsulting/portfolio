@@ -35,6 +35,12 @@
     resumeBtn.remove(); // no résumé set: drop the button and its dead href
   }
 
+  const github = el("a", "btn btn-quiet", "GitHub ↗");
+  github.href = "https://github.com/apxaiconsulting";
+  github.target = "_blank";
+  github.rel = "noopener";
+  $(".hero-actions").appendChild(github);
+
   const metaUl = $("#heroMeta");
   (p.meta || []).forEach((m) => metaUl.appendChild(el("li", null, m)));
 
@@ -119,26 +125,35 @@
 
   /* ---------------- project filters ---------------- */
 
-  const groups = ["All"].concat(
+  const hasFeatured = C.projects.some((p) => p.featured);
+  const groups = (hasFeatured ? ["Featured"] : []).concat(
+    ["All", "Live demos"],
     C.projects
       .map(groupOf)
       .filter((g, idx, arr) => arr.indexOf(g) === idx)
   );
 
   const filters = $("#filters");
+  const showGroup = (group) => {
+    grid.querySelectorAll(".card").forEach((card, i) => {
+      const project = C.projects[i];
+      const show = group === "All" || card.dataset.group === group ||
+        (group === "Featured" && project.featured) ||
+        (group === "Live demos" && project.link);
+      card.classList.toggle("is-hidden", !show);
+    });
+  };
+  showGroup(groups[0]);
   if (groups.length > 2) {
     groups.forEach((g, idx) => {
-      const chip = el("button", "chip", g === "All" ? "All projects" : g);
+      const chip = el("button", "chip", g === "All" ? "All projects (" + C.projects.length + ")" : g);
       chip.type = "button";
       chip.setAttribute("aria-pressed", idx === 0 ? "true" : "false");
       chip.addEventListener("click", () => {
         filters.querySelectorAll(".chip").forEach((c) =>
           c.setAttribute("aria-pressed", c === chip ? "true" : "false")
         );
-        grid.querySelectorAll(".card").forEach((card) => {
-          const show = g === "All" || card.dataset.group === g;
-          card.classList.toggle("is-hidden", !show);
-        });
+        showGroup(g);
       });
       filters.appendChild(chip);
     });
@@ -222,6 +237,7 @@
   };
   addLink("Email", p.email, "mailto:" + p.email);
   addLink("LinkedIn", p.linkedinLabel || p.linkedin, p.linkedin);
+  addLink("GitHub", "apxaiconsulting", github.href);
   addLink("Phone", p.phone, "tel:" + (p.phoneHref || p.phone));
   if (p.resume) addLink("Résumé", "Download PDF", p.resume);
 
